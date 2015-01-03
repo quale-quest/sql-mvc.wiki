@@ -1,1 +1,6 @@
-Work in progress - the download and install instructions should be available 3 Jan
+Install files is up , instructions are at:
+
+https://github.com/quale-quest/sql-mvc/blob/master/Install.md
+
+Please give feedback.
+Thanks
