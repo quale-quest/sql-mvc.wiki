@@ -4,7 +4,7 @@ any Sub-folders become part of the 2 level main menu system.
 Any quicc files within there is added to the menu as targets.
 
 You can order the list (file or folder) by prefixing the 
-name with an integer and underscore.
+name with an integer and underscore which will not show in the UI.
 Example : 01_introduction.quicc
 
 
