@@ -20,11 +20,12 @@ Menus have optionally a menu group that determines the menu style and opening an
 * <#:link --{form:"Dashboard/Dashboard",title:"Dashboard"}>
 * <#:button --{form:"Operator/Inbox",glymph:"box-outgoing-b",title:"Dashboard"} >
 
-Links in buttons and menus can be made to any .quicc page (file). They appear in the context of the page content.
-Omitting the form Property will make the link or button reload the current page.
+Links in buttons and menus can be made to any .quicc page (file). They appear in the context of the page content. Omitting the form Property will make the link or button reload the current page.
 
-It is possible to pass context information to the target form, in the form of SQL elements
-From=Table_name and Where="any where clause relative to the current page context"
+Context information is always passed to the target form,
+when not set it will default to the operator table and primary key (Z$USER.ref / configurable) .
+else you can set it with  --{from:"Table_name",Where:"any where clause relative to the current page context"}.
+The context information record is then available in the target as "master.any_field_name".
 
 It is possible to execute a SQL script, for example:
 ```
@@ -37,7 +38,7 @@ with the changes made by the SQL script of the user context variable.
 
 More on table buttons in the table sections.
 
-##A manual menus
+##Manual menus
 Everything that applies to links and buttons also apply to menus, 
 
 ###Menu groups
