@@ -2,8 +2,8 @@
 it has to be enabled somewhere in order for it to form part of the system. You may have many plug-ins that 
 are installed but none of them may be in use.
 
-**Drop-ins* are any code that is automatically used once it is installed, you don't have to configure it.
-It may inject itself into you application pages as menus or options, If you want to remove it you npm uninstall 
+**Drop-ins** are any code that is automatically used once it is installed, it does not have to be configured.
+It may inject itself into your application pages as menus or options, If you want to remove it you npm uninstall 
 the whole drop-in. Depending on the design of the drop-in it could include some disabled features
 that have to be configured or some enabled features that can be disabled, but the general idea is drop and go.
 
