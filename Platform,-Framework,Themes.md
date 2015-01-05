@@ -8,11 +8,11 @@ The platform is made to support any variety of custom frameworks, and themes.
 
 Initially there is only one framework (called UI1) and one theme (called UI1).
 
-I hope to expand on the available frameworks and themes.
-
 Making custom themes is quite easy, but custom frameworks require a lot more work.
 
-If SQL-MVC becomes popular the likes of TemplateMonster, Theme-forest and other
- might do better themes and frameworks for SQL-MVC.
+We will expand on the available frameworks and themes, which will be installable via npm as dependencies.
 
+We will setup a market place for third party framework and theme developers to commercialize their artwork.
+
+If you are a template or theme developer for the likes of WordPress, Drupal, HTML etc, consider converting your works for use with SQL-MVC.
 
