@@ -8,7 +8,8 @@ The platform is made to support any variety of custom frameworks, and themes.
 
 Initially there is only one framework (called UI1) and one theme (called UI1).
 
-Making custom themes is quite easy, but custom frameworks require a lot more work.
+Making custom themes is quite easy, but custom frameworks require a lot more work,
+however customizing parts of the framework is easy (TODO: write a page on custom framework elements).
 
 We will expand on the available frameworks and themes, which will be installable via npm as dependencies.
 
