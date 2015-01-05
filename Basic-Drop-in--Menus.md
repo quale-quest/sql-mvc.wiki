@@ -1,7 +1,7 @@
 #Menus and links
 ##Basic drop-in-menus
 With the default UI, Quicc will scan you project folders for a folder named MainMenu,
-any Sub-folders become part of the 2 level main menu system.
+any files and Sub-folders become part of the 2 level main menu system.
 Any quicc files within there is added to the menu as targets.
 
 You can order the list (file or folder) by prefixing the 
