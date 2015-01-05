@@ -47,7 +47,8 @@ Everything that applies to links and buttons also apply to menus,
 <#:MenuScan --{menuname:"MainMenu"}>
 <#:MenuEnd >
 ```
-Setting a name starts a menu group and MenuEnd ends it, the style sets the 
+Setting a the name to "Start" starts a menu group and MenuEnd ends it, you can make
+a sub-menu by setting a name other than start(also end it with Menuend), the style sets the 
 style for all the sub-menus, (they should not be individually styled).
 
 Manual menus should have a form: set else they will just reload the current page.
