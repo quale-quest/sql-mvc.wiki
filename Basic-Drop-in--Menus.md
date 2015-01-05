@@ -55,13 +55,14 @@ Manual menus should have a form: set else they will just reload the current page
 MenuScan - this is the magic of drop in menus, like in the opening secion of this page we describe the MainMenu, this is where it gets scanned for. You can scan for any menu system like this, for example you may want to setup a TOC on a wiki or such.
 
 #Page layout with header, footer and user menus.
-The whole page layout comes from LayoutOpen.quicc in your application folder,
-there are several manual directives to make up the context menus in the header.
-You can add any manual menu options in here.
+The whole page layout comes from LayoutOpen.quicc and LayoutClose.quicc in your application folder,
+there are several manual menus and menu groups to make up the context menus in the header.
+You can add any manual menu options in here, or even more drop-in menus.
 
 
 ##In theme "UI1" the following nav Icons are available:
-**usage :  icon="nav-icon name_of_the_icon_below"
+usage :  icon="nav-icon name_of_the_icon_below"
+
 addressbook-icon 
 btns-icons 
 calendar-icon 
@@ -81,7 +82,8 @@ widget-icon
 zxsoftlist-icon 
 
 ##In theme "UI1" the following Button glymph's are available:
-**usage :  glymph="name_of_the_glymph_below"
+usage :  glymph="name_of_the_glymph_below"
+
 Paypal-tr-b 
 acces-denied-sign-b 
 admin-user-b 
