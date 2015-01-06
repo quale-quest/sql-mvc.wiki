@@ -18,7 +18,7 @@ SQL is a data manipulation language, intended to deal only with the data,
 but writing a web app in pure SQL is not possible, even with adding in 
 SQL/PL (procedural language / stored procedures) it is still impractical.
 
-enter **QUALE** - QUery Application Language Extensions these are a few Extensions to SQL/PL to make it more practical.
+enter **QUALE** - QUery Application Language Extensions these are a few Extensions to SQL/PL to make it more practical for writing applications.
 
 enter **QUICC** -  QUale Inline Comment Code. A syntax to bridge SQL to HTML/JavaScript.
 
