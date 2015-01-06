@@ -16,8 +16,8 @@ into Record_name select first 1....;  --creates a in script (in memory read only
 
 ##Context records
 Context records are visualized and you can have any field name without it being declared, its type is varchar(250) and default is ''.
-* session - context variables unique to the current operator in the current log-in session.
-* my      - context variables unique to the current operator - persistent until cleared (or 30 days unused).
+* session - context variables unique to the current operator in the current log-in session. Session.id is a predefined read only field that reflects the current log-in session id.
+* my      - context variables unique to the current operator - persistent until cleared.
 * here    - context variables unique to the current operator in the current page, when he re-log-ins the variable will still be here, in this page.
 * system   - context variables shared with every one on this database.
 
