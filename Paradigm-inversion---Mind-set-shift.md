@@ -29,10 +29,9 @@ SQL-MVC is a thin layer of abstraction, (and support) between SQL and HTML/JavaS
 
 ###My definitions:
 
-* Qualia is the least amount of meta information required that would effect a substantially similar user experience,
-irrespective of the technologies employed to deliver the experience.
+* Qualia is the least amount of meta information required that would effect a substantially similar user experience,irrespective of the technologies employed to deliver the experience. - Lafras
 
-* a Quale is a quality that describes a part of an experience, but it never can, or needs to describe the entire experience.
+* a Quale is a quality that describes a part of an experience, but it never can, or needs to describe the entire experience. - Lafras
 
 This is a pragmatic use of the philosophical concept of [Qualia](http://en.wikipedia.org/wiki/Qualia).
 
