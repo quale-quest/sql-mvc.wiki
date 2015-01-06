@@ -1,7 +1,7 @@
 
 ##IS SQL-MVC really MVC? It does not look like it!
 
-Yes, although you might call it mVc, as the model, is often extracted from the database and the controller part is often abstracted away. So it looks like all you ever write is Views. But when you start creating your own widgets you get to see how the Controller comes into play.
+Yes, although it is not like what you find in normal JavaScript, The Models, Controllers and Views are all expressed as Quicc application files.
 
 ##Can I use MySQL or MS-SQL?
 
