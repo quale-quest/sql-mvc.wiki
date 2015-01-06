@@ -1,7 +1,7 @@
 Started fleshing out the manuals pages in the wiki.
 
 ##Understanding the architecture.
-
+* [How does SQL-MVC work](https://github.com/quale-quest/sql-mvc/wiki/How-does-SQL-MVC-work)
 * [Paradigm inversion / Mind set shift](https://github.com/quale-quest/sql-mvc/wiki/Paradigm-inversion---Mind-set-shift)
 * [Platform,-Framework,Themes](https://github.com/quale-quest/sql-mvc/wiki/Platform,-Framework,Themes)
 * [Cascading file inheritance](https://github.com/quale-quest/sql-mvc/wiki/Cascading-Directory---file-inheritance)
