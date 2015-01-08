@@ -17,7 +17,7 @@ You have full control of the client side look, feel and behavior, the default fr
 when a change is detected (or on a CLI command) it compiles the applications that have changed. 
 It has a dependency tracker, so when a common file changes it may recompile several applications/pages.
 
-2. When the compiler runs, it searches for files in a inheritable manner so you can have your local application files, files common to many applications, or framework library files. You can have library or common files that have been superseded by custom files in the local directories (TODO Write a detailed page on the file inheritance).
+2. When the compiler runs, it searches for files in a inheritable manner so you can have your local application files, files common to many applications, or framework library files. You can have library or common files that have been superseded by custom files in the local directories [Detailed](https://github.com/quale-quest/sql-mvc/wiki/Cascading-Directory---file-inheritance).
 
 3. The compiler automatically includes files in the Models and Controllers directories ( again using the inheritance model).
 
