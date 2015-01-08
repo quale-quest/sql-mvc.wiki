@@ -9,7 +9,7 @@ name with an integer and underscore which will not show in the UI.
 Example : 01_introduction.quicc
 
 For more control over the menu you can place in the file:
-<#:dropinmenu --{icon:"nav-icon addressbook-icon",title:"drop-in demo"}>
+`<#:dropinmenu --{icon:"nav-icon addressbook-icon",title:"drop-in demo"}>`
 This allows you to set the icon and title.
 
 ##General info on Menus, Links and buttons
@@ -17,8 +17,8 @@ Menus, Links and Buttons are all action items, they all operate the same manner,
 Menus have optionally a menu group that determines the menu style and opening and closing structures to group the menus into cohesive containers, where buttons and links are loose.
 
 ##Advanced Links and buttons
-* <#:link --{form:"Dashboard/Dashboard",title:"Dashboard"}>
-* <#:button --{form:"Operator/Inbox",glymph:"box-outgoing-b",title:"Dashboard"} >
+* `<#:link --{form:"Dashboard/Dashboard",title:"Dashboard"}>`
+* `<#:button --{form:"Operator/Inbox",glymph:"box-outgoing-b",title:"Dashboard"} >`
 
 Links in buttons and menus can be made to any .quicc page (file). They appear in the context of the page content. Omitting the form Property will make the link or button reload the current page.
 
@@ -28,11 +28,11 @@ else you can set it with  --{from:"Table_name",Where:"any where clause relative 
 The context information record is then available in the target as "master.any_field_name".
 
 It is possible to execute a SQL script, for example:
-```
-<#:button
---{title:"all"}
-set my.todo_type='';>
-```
+
+`<#:button`
+`--{title:"all"}`
+`set my.todo_type='';>`
+
 In this example there is no target (form:"") for this button, so it will reload the current page
 with the changes made by the SQL script of the user context variable.
 
