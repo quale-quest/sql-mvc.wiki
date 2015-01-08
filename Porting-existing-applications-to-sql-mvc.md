@@ -12,7 +12,7 @@ the ability to automate is compromised.
 
 
 ##Work flow
-1. set the database scheme mode.
+1. set the database scheme maintenance mode.
 2. when compiling quicc will create a reflection.sql file containing the raw database model.
 It is a good idea to keep this file under version control, it also places a every change in the audit directory.
 3. add the contents of this file to the models/common.quicc file
