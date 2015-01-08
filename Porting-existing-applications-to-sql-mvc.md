@@ -16,7 +16,7 @@ the ability to automate is compromised.
 2. when compiling quicc will create a reflection.sql file containing the raw database model.
 It is a good idea to keep this file under version control, it also places a every change in the audit directory.
 3. add the contents of this file to the models/common.quicc file
-add <pre><pre process=sql></pre> as the opening line.    
+add < pre process=sql > as the opening line.    
 4. To start with your model has very little/no qualia, so add some....
 
 5. Examine your use / naming patterns especially is you have used domains(data types ) 
@@ -37,6 +37,8 @@ check this with diff to monitor the progress and changes as they occur.
 
 10. Write a SQL queries to produce the views,
 write/move business logic into the controllers, and use them from the views.
+
+11. develop and test your application
 
 ##variances based on intent
 
