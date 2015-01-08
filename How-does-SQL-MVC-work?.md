@@ -8,7 +8,9 @@ All the business logic remains in the database server.
 
 You have full control of the client side look, feel and behavior, the default framework and theme is just to give you a quicc start.
 
-##Workflow
+##Detailed
+*Workflow*
+
 1. You develop the application by writing models,views and controllers which you place in files in the Quale  application directory tree.
 
 1. In development mode the server  watches the Quale folders for changes to your application source,
@@ -48,16 +50,14 @@ And the (server) cycle repeats.
 
 #How Qualia work
 
-Each field in the model, (or when used in a view or controller) is exposed to regex searches against it's model definition, that regex adds qualia (properties) to the meta data of that field, then the
-qualia is matched to the classes of qualia  you  specify (and some pre-defined), then finally the qualia from the immediate context is added,
-this forms a cascading qualia inheritance model (similar to css properties). So when you issue "select field from table" ,the compiler has 
-assimilated all the necessary information of the field and the table to produce a sensible user interface.
+Each field in the model, (or when used in a view or controller) is exposed to regex searches against it's model definition, this adds qualia (properties) the field, then the specified qualia from the field context in the table model  is added, then the qualia is matched to the general classes of qualia  you specify (and some from the framework), then finally the qualia from the context where it is being used is added,
+this forms a cascading qualia inheritance model (similar to css properties). So when you issue "select field from table" ,the compiler has assimilated all the necessary information of the field and the table to produce a sensible user interface.
 
 
-#How widgets work
+#How the user interface works.
 
 ###Element dictionary
-Each framework provides a element dictionary, and your application Views can contain custom element code.
+Each framework provides a element dictionary, and your application Views can add custom elements.
 
 Each element (display, input ,link/menu/button, table/container) has an action, type, style and substyle property, which is used to look up from the element dictionary the code that will be injected into the HTML (and JS if needed).
 
