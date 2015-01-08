@@ -48,7 +48,7 @@ The database is updated, and the stored procedure uses the nav-id to locate the 
 And the (server) cycle repeats.
 
 
-#How Qualia work
+#How Qualia works.
 
 Each field in the model, (or when used in a view or controller) is exposed to regex searches against it's model definition, this adds qualia (properties) the field, then the specified qualia from the field context in the table model  is added, then the qualia is matched to the general classes of qualia  you specify (and some from the framework), then finally the qualia from the context where it is being used is added,
 this forms a cascading qualia inheritance model (similar to css properties). So when you issue "select field from table" ,the compiler has assimilated all the necessary information of the field and the table to produce a sensible user interface.
