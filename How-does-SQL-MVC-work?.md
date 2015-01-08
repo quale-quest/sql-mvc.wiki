@@ -9,9 +9,9 @@ All the business logic remains in the database server.
 You have full control of the client side look, feel and behavior, the default framework and theme is just to give you a quicc start.
 
 ##Detailed
-1. Firstly the server in development mode watches the Quale folders for changes to your application source,
-when detect a change or when a CLI command is issued it compiles the applications that have changed. 
-It has a dependency tracker, so when a common files changes it may recompile several applications/pages.
+1. Firstly in development mode the server  watches the Quale folders for changes to your application source,
+when a change is detected or when a CLI command is issued it compiles the applications that have changed. 
+It has a dependency tracker, so when a common file changes it may recompile several applications/pages.
 
 2. When the compiler runs, it searches for files in a inheritable manner so you can have library files, that have been superseded 
 with custom files, similar to what (CSS does for styles).
