@@ -11,7 +11,7 @@ are almost completely automated, but when parts of the schema is defined by othe
 the ability to automate is compromised.
 
 
-##Work flow
+##Porting work flow
 1. set the database scheme maintenance mode.
 2. when compiling quicc will create a reflection.sql file containing the raw database model.
 It is a good idea to keep this file under version control, it also places a every change in the audit directory.
