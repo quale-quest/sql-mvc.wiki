@@ -10,7 +10,7 @@ You have full control of the client side look, feel and behavior, the default fr
 
 ##Detailed
 *Workflow*
-
+(diagram)[https://cloud.githubusercontent.com/assets/5948065/5691274/a9429c0a-98c6-11e4-929e-9f241abed783.png]
 1. You develop the application by writing models,views and controllers which you place in files in the Quale  application directory tree.
 
 1. In development mode the server  watches the Quale folders for changes to your application source,
