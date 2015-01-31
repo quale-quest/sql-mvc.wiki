@@ -72,6 +72,9 @@ the following names are often used for conventional purpose in the default UI
 
 **title** the display name for a field, normally a decorated field name is used if not specified.
 
+**width** and **height** is the HTML width and height properties
+
+**length** and **max_length** limits the input box side and number of characters.
 
 
 
