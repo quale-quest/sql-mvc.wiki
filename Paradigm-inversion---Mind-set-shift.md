@@ -44,11 +44,9 @@ Normally (often) when conceiving a traditional web application, you will first s
 into which framework, what HTML, CSS and JavaScript you will need, you will probably work on a prototype a home page before anything else.
 
 In Qualic system, forget about the implementation, focus on the data model, and the processes used to alter and interact with the data 
-(controllers), then design the views. With the correct model and controllers the views are trivial to construct. Finally customise the system level
+(controllers), then design the views. With the correct model and controllers the views are trivial to construct. Finally customize the system level
 make it attractive and distinctive, without affecting the operation of the application it self.
 
-The best part of that is the artistic part can be done by a person with a different skill set to the programmer, without risking the operation of the application.
-Rarely you may want to design a key widget, prior to commencing the application design.
 
 
 
