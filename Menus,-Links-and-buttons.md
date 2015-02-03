@@ -229,3 +229,14 @@ visa-tw-b
 word-documents-b 
 youTube-b 
 zip-files-b 
+
+##In theme "UI1" the following Link glymph's are available:
+usage : style="ImageLink"  glymph="name_of_the_glymph_below"
+
+p-edit
+p-del
+p-forward
+p-reply
+p-publish
+p-approve
+p-solve
