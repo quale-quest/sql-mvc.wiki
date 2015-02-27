@@ -70,7 +70,9 @@ the context of the Qualia of the its associated field  elements and its table co
 ###Program flow control
 The language is very declarative, so it does not have loops (it does not need then either!), but it does have conditional execution: 
 Any element can be enabled or disabled/hidden by conditional sql code such as 
->ifquery (select count(ref) from todo_mvc where owner=session.id and status='')=1)
+>ifquery (select count(ref) from todo_mvc where owner=session.id and status='')=1)<br>
+>print Only one Left<br>
+>endquery
 
 The button and link elements can execute SQL code when the button is pressed:
 >button(title:"Clear Completed")<br>
