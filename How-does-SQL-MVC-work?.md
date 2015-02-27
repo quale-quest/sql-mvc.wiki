@@ -73,8 +73,8 @@ Any element can be enabled or disabled/hidden by conditional sql code such as
     ifquery (select count(ref) from todo_mvc where owner=session.id and status='')=1)
 
 The button and link elements can execute SQL code when the button is pressed:
-`button(title:"Clear Completed")
-update todo_mvc set status='3' where owner=session.id and (status='1');`
+>button(title:"Clear Completed")
+>update todo_mvc set status='3' where owner=session.id and (status='1');`
 
 The tables have full CRUD ability (set per field according to the qualia, Action:["View"|"Edit"|"Hide"|"Link"]).
 
