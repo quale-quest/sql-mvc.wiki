@@ -8,5 +8,6 @@ Started fleshing out the manuals pages in the wiki.
 * [Plug-ins-vs.-Drop-ins](https://github.com/quale-quest/sql-mvc/wiki/Plug-ins-vs.-Drop-ins)
 
 ##Tutorials
+* [tutorial index](https://github.com/quale-quest/sql-mvc/blob/master/doc/Tutorials.md#sql-mvc-tutorials)
 
 ##Motivation
