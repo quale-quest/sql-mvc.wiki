@@ -68,11 +68,14 @@ Now the code looked up from the  element dictionary also passes through a mustac
 the context of the Qualia of the its associated field  elements and its table context available to the template, so a creative UI creator can extract a lot of info and create the element such that it is responsive to a wide range of qualia.
 
 ###Program flow control
-Any element can be enabled or disabled/hidden by conditional sql code such as --{if:"(select count(ref) from todo_mvc where owner=session.id and status='')=1" }
+The language is very declarative, so it does not have loops (it does not need then either!), but it does have conditional execution: 
+Any element can be enabled or disabled/hidden by conditional sql code such as 
+    ifquery (select count(ref) from todo_mvc where owner=session.id and status='')=1)
 
-The elements can execute SQL code such as <#:button --{title:"Clear Completed"} update todo_mvc set status='3' where owner=session.id and (status='1');>
+The button and link elements can execute SQL code when the button is pressed:
+    button(title:"Clear Completed")
+    update todo_mvc set status='3' where owner=session.id and (status='1');
 
 The tables have full CRUD ability (set per field according to the qualia, Action:["View"|"Edit"|"Hide"|"Link"]).
-
 
 
